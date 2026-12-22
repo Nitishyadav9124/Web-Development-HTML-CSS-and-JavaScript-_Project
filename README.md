@@ -41,10 +41,10 @@ Nitish-Yadav_RU-26-01238_CSE-Cybersecurity/
 
 ## How to Publish on GitHub & Enable GitHub Pages
 
-1. Create a new **public** repository on GitHub (for example, `Nitish-Yadav_RU-26-01238_CSE-Cybersecurity`).
+1. Create a new **public** repository on GitHub (for example, `Web-Development-HTML-CSS-and-JavaScript-_Project`).
 2. Push this local repository to GitHub:
    ```bash
-   git remote add origin https://github.com/Nitishyadav9124/Nitish-Yadav_RU-26-01238_CSE-Cybersecurity.git
+   git remote add origin https://github.com/Nitishyadav9124/Web-Development-HTML-CSS-and-JavaScript-_Project.git
    git branch -M main
    git push -u origin main
    ```
@@ -52,6 +52,6 @@ Nitish-Yadav_RU-26-01238_CSE-Cybersecurity/
 4. Under **Build and deployment → Source**, choose **Deploy from a branch**.
 5. Select branch `main` and folder `/ (root)`, then click **Save**.
 6. Wait ~1 minute and open the published URL:
-   - Hub page: `https://nitishyadav9124.github.io/Nitish-Yadav_RU-26-01238_CSE-Cybersecurity/`
-   - Practical 5 site: `https://nitishyadav9124.github.io/Nitish-Yadav_RU-26-01238_CSE-Cybersecurity/practical5/`
+   - Hub page: `https://nitishyadav9124.github.io/Web-Development-HTML-CSS-and-JavaScript-_Project/`
+   - Practical 5 site: `https://nitishyadav9124.github.io/Web-Development-HTML-CSS-and-JavaScript-_Project/practical5/`
 7. Share the respective public GitHub file links and the live GitHub Pages URL with your subject teacher.
