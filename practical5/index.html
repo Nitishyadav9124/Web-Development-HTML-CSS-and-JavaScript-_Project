@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<!--
+  Purpose: Practical 5 - Unit 5: Web Hosting and Deployment.
+  College Event Website (TechNova 2026) organized with separate HTML, CSS,
+  and image folders, ready for deployment via GitHub Pages.
+-->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TechNova 2026 | Annual College Tech Fest</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="nav-container">
+      <a href="#top" class="logo">TechNova <span>2026</span></a>
+      <nav aria-label="Main Navigation">
+        <ul class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#details">Event Info</a></li>
+          <li><a href="#schedule">Schedule</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero" id="top">
+    <img
+      src="images/hero-banner.jpg"
+      alt="Students collaborating in a bright modern university auditorium during TechNova 2026"
+      class="hero-bg"
+    >
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-kicker">Rungta International Skills University, Bhilai</p>
+      <h1>TechNova 2026</h1>
+      <p class="hero-tagline">
+        Annual Inter-Collegiate Technical Festival &mdash; Innovate, Code, Build, and Compete.
+      </p>
+      <p class="hero-meta">December 28&ndash;29, 2026 &nbsp;|&nbsp; Main Innovation Auditorium &amp; CS Block</p>
+      <div class="hero-actions">
+        <a href="#schedule" class="btn btn-primary">View Schedule</a>
+        <a href="#contact" class="btn btn-outline">Contact Organizers</a>
+      </div>
+    </div>
+  </section>
+
+  <main>
+    <section class="section" id="about">
+      <div class="container about-grid">
+        <div class="about-text">
+          <p class="section-eyebrow">About the Event</p>
+          <h2>Where Curiosity Meets Engineering</h2>
+          <p>
+            TechNova 2026 is the flagship two-day technical festival hosted by the School of
+            Computer Science and Engineering at Rungta International Skills University, Bhilai.
+            It brings together student developers, designers, and hardware enthusiasts from
+            colleges across the region.
+          </p>
+          <p>
+            Participate in hands-on hackathons, competitive coding rounds, UI/UX design sprints,
+            technical quizzes, and expert keynote talks designed to sharpen practical skills and
+            spark collaborative innovation.
+          </p>
+        </div>
+        <div class="about-image-wrap">
+          <img
+            src="images/hackathon.jpg"
+            alt="Three computer science students working together with laptops during the hackathon"
+            class="about-image"
+          >
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="details">
+      <div class="container">
+        <p class="section-eyebrow">Event Snapshot</p>
+        <h2>Key Event Details</h2>
+        <div class="info-grid">
+          <article class="info-card">
+            <h3>Event Name</h3>
+            <p><strong>TechNova 2026</strong></p>
+            <p>Annual Inter-Collegiate Technical Festival</p>
+          </article>
+          <article class="info-card">
+            <h3>Dates &amp; Timing</h3>
+            <p><strong>December 28 &ndash; 29, 2026</strong></p>
+            <p>9:00 AM to 5:00 PM IST</p>
+          </article>
+          <article class="info-card">
+            <h3>Venue</h3>
+            <p><strong>Main Innovation Auditorium &amp; CS Block</strong></p>
+            <p>Rungta International Skills University, Bhilai, Chhattisgarh</p>
+          </article>
+          <article class="info-card">
+            <h3>Eligibility</h3>
+            <p><strong>Open to All UG &amp; PG Students</strong></p>
+            <p>Valid college ID card required at check-in</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="schedule">
+      <div class="container">
+        <p class="section-eyebrow">Program Agenda</p>
+        <h2>Two-Day Event Schedule</h2>
+
+        <div class="table-wrap">
+          <table class="schedule-table">
+            <thead>
+              <tr>
+                <th>Day</th>
+                <th>Time</th>
+                <th>Session / Competition</th>
+                <th>Venue</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Day 1 &bull; Dec 28</td>
+                <td>09:00 AM &ndash; 10:00 AM</td>
+                <td>Registration &amp; Opening Ceremony</td>
+                <td>Main Auditorium</td>
+              </tr>
+              <tr>
+                <td>Day 1 &bull; Dec 28</td>
+                <td>10:30 AM &ndash; 12:30 PM</td>
+                <td>Keynote: Modern Web &amp; AI Systems</td>
+                <td>Main Auditorium</td>
+              </tr>
+              <tr>
+                <td>Day 1 &bull; Dec 28</td>
+                <td>01:30 PM &ndash; 04:30 PM</td>
+                <td>Competitive Coding Challenge</td>
+                <td>CS Lab 1 &amp; Lab 2</td>
+              </tr>
+              <tr>
+                <td>Day 2 &bull; Dec 29</td>
+                <td>09:30 AM &ndash; 12:30 PM</td>
+                <td>Web Design &amp; UI Hackathon</td>
+                <td>Innovation Lab</td>
+              </tr>
+              <tr>
+                <td>Day 2 &bull; Dec 29</td>
+                <td>01:30 PM &ndash; 03:30 PM</td>
+                <td>Technical Quiz &amp; Robotics Showcase</td>
+                <td>Seminar Hall B</td>
+              </tr>
+              <tr>
+                <td>Day 2 &bull; Dec 29</td>
+                <td>04:00 PM &ndash; 05:00 PM</td>
+                <td>Valedictory &amp; Prize Distribution</td>
+                <td>Main Auditorium</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="contact">
+      <div class="container">
+        <p class="section-eyebrow">Get in Touch</p>
+        <h2>Contact Details</h2>
+        <div class="contact-grid">
+          <div class="contact-card">
+            <h3>Faculty Coordinator</h3>
+            <p>Dr. Ananya Sharma</p>
+            <p>Dept. of Computer Science &amp; Engineering</p>
+            <p>Email: <a href="mailto:technova2026@rungta-example.edu.in">technova2026@rungta-example.edu.in</a></p>
+          </div>
+          <div class="contact-card">
+            <h3>Student Helpdesk</h3>
+            <p>TechNova Organizing Committee</p>
+            <p>Phone: <a href="tel:+917882200100">+91 788 220 0100</a></p>
+            <p>Hours: Mon&ndash;Fri, 10:00 AM &ndash; 4:00 PM</p>
+          </div>
+          <div class="contact-card">
+            <h3>Campus Address</h3>
+            <p>Rungta International Skills University</p>
+            <p>Kohka-Kurud Road, Bhilai</p>
+            <p>Chhattisgarh &ndash; 490024, India</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 TechNova &bull; Rungta International Skills University, Bhilai</p>
+      <p>Web Development Lab (RU-100-01-00002-V2) &ndash; Practical 5 (Unit 5: GitHub Pages)</p>
+    </div>
+  </footer>
+
+</body>
+</html>

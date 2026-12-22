@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<!--
+  Purpose: Practical 3 - Unit 3: CSS.
+  Responsive college course page using an external stylesheet (style.css),
+  CSS Grid layout, box model properties, hover pseudo-classes, and media queries.
+-->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Academic Programs | Rungta International Skills University</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand">
+        <p class="eyebrow">School of Computer Science &amp; Engineering</p>
+        <h1>Academic Programs</h1>
+      </div>
+      <nav aria-label="Course Navigation">
+        <ul class="nav-list">
+          <li><a href="#btech-cse">B.Tech CSE</a></li>
+          <li><a href="#bca">BCA</a></li>
+          <li><a href="#mtech-ai">M.Tech AI</a></li>
+          <li><a href="#contact">Admissions</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="intro">
+      <h2>Build Your Future in Technology</h2>
+      <p>
+        Explore our industry-aligned degree programs designed to combine strong computer science
+        foundations with hands-on laboratories, real-world projects, and mentorship.
+      </p>
+    </section>
+
+    <section class="course-grid" aria-label="Course Information Sections">
+
+      <article class="course-card" id="btech-cse">
+        <span class="badge">Undergraduate &bull; 4 Years</span>
+        <h3>B.Tech in Computer Science &amp; Engineering</h3>
+        <p>
+          A comprehensive engineering degree covering data structures, operating systems,
+          databases, computer networks, and full-stack web development.
+        </p>
+        <ul class="highlights">
+          <li><strong>Eligibility:</strong> 10+2 with PCM (min. 50%)</li>
+          <li><strong>Duration:</strong> 8 Semesters</li>
+          <li><strong>Focus:</strong> Software Engineering &amp; Systems</li>
+        </ul>
+        <a class="course-link" href="#contact">Request Syllabus &rarr;</a>
+      </article>
+
+      <article class="course-card" id="bca">
+        <span class="badge">Undergraduate &bull; 3 Years</span>
+        <h3>Bachelor of Computer Applications (BCA)</h3>
+        <p>
+          A practice-oriented program focused on programming fundamentals, web technologies,
+          mobile application development, and cloud computing basics.
+        </p>
+        <ul class="highlights">
+          <li><strong>Eligibility:</strong> 10+2 in any stream (min. 45%)</li>
+          <li><strong>Duration:</strong> 6 Semesters</li>
+          <li><strong>Focus:</strong> Application &amp; Web Development</li>
+        </ul>
+        <a class="course-link" href="#contact">Request Syllabus &rarr;</a>
+      </article>
+
+      <article class="course-card" id="mtech-ai">
+        <span class="badge">Postgraduate &bull; 2 Years</span>
+        <h3>M.Tech in AI &amp; Data Science</h3>
+        <p>
+          An advanced postgraduate program emphasizing machine learning, deep neural networks,
+          big data analytics, and applied research with capstone dissertation work.
+        </p>
+        <ul class="highlights">
+          <li><strong>Eligibility:</strong> B.Tech/BE or MCA (min. 55%)</li>
+          <li><strong>Duration:</strong> 4 Semesters</li>
+          <li><strong>Focus:</strong> Machine Learning &amp; Analytics</li>
+        </ul>
+        <a class="course-link" href="#contact">Request Syllabus &rarr;</a>
+      </article>
+
+    </section>
+
+    <section class="admissions-banner" id="contact">
+      <h2>Admissions Open for 2026&ndash;27</h2>
+      <p>
+        Visit the Admissions Office at Rungta International Skills University, Bhilai, or reach us at
+        <a href="mailto:admissions@rungta-example.edu.in">admissions@rungta-example.edu.in</a>.
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Rungta International Skills University, Bhilai &bull; Web Development Lab (Practical 3 &ndash; Unit 3: CSS)</p>
+  </footer>
+
+</body>
+</html>

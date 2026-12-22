@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<!--
+  Purpose: Practical 4 - Unit 4: JavaScript Fundamentals.
+  An interactive simple calculator with separate functions for each arithmetic
+  operation, conditional division-by-zero protection, addEventListener() event
+  handling, and DOM result updates.
+-->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interactive Simple Calculator | Practical 4</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="calculator-card">
+    <header class="card-header">
+      <p class="unit-tag">Unit 4 &bull; JavaScript Fundamentals</p>
+      <h1>Simple Calculator</h1>
+      <p class="subtitle">Enter two numbers and choose an arithmetic operation.</p>
+    </header>
+
+    <div class="input-group">
+      <label for="num1">First Number</label>
+      <input type="number" id="num1" step="any" placeholder="e.g., 25">
+    </div>
+
+    <div class="input-group">
+      <label for="num2">Second Number</label>
+      <input type="number" id="num2" step="any" placeholder="e.g., 5">
+    </div>
+
+    <div class="operations" role="group" aria-label="Arithmetic Operations">
+      <button type="button" id="btn-add" class="op-btn">+ Add</button>
+      <button type="button" id="btn-subtract" class="op-btn">&minus; Subtract</button>
+      <button type="button" id="btn-multiply" class="op-btn">&times; Multiply</button>
+      <button type="button" id="btn-divide" class="op-btn">&divide; Divide</button>
+    </div>
+
+    <button type="button" id="btn-clear" class="clear-btn">Clear Inputs</button>
+
+    <section class="result-panel" id="result-panel" aria-live="polite">
+      <p class="result-label">Calculation Output</p>
+      <p id="expression-display" class="expression-text">&mdash;</p>
+      <p id="result-display" class="result-value">Waiting for input</p>
+    </section>
+
+    <footer class="card-footer">
+      Web Development Lab (RU-100-01-00002-V2) &ndash; Practical 4
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,185 @@
+/* Stylesheet for Practical 4 - Interactive Simple Calculator */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #eef2f6;
+  color: #1e293b;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px 16px;
+}
+
+.calculator-card {
+  width: 100%;
+  max-width: 440px;
+  background-color: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 14px;
+  padding: 28px;
+  box-shadow: 0 12px 30px rgba(15, 23, 42, 0.1);
+}
+
+.card-header {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.unit-tag {
+  display: inline-block;
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #0f4c5c;
+  background-color: #e0f2f1;
+  padding: 4px 10px;
+  border-radius: 999px;
+  margin-bottom: 8px;
+}
+
+.card-header h1 {
+  font-size: 1.75rem;
+  color: #0f172a;
+}
+
+.subtitle {
+  font-size: 0.92rem;
+  color: #64748b;
+  margin-top: 4px;
+}
+
+.input-group {
+  margin-bottom: 16px;
+}
+
+.input-group label {
+  display: block;
+  font-weight: 600;
+  font-size: 0.92rem;
+  color: #0f172a;
+  margin-bottom: 6px;
+}
+
+.input-group input[type="number"] {
+  width: 100%;
+  padding: 12px 14px;
+  font-size: 1.05rem;
+  font-family: "Consolas", "Courier New", monospace;
+  border: 1.5px solid #94a3b8;
+  border-radius: 8px;
+  color: #0f172a;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.input-group input[type="number"]:focus {
+  outline: none;
+  border-color: #0f4c5c;
+  box-shadow: 0 0 0 3px rgba(15, 76, 92, 0.16);
+}
+
+.operations {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.op-btn {
+  padding: 12px 14px;
+  font-size: 1rem;
+  font-weight: 700;
+  color: #ffffff;
+  background-color: #0f4c5c;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s, transform 0.1s;
+}
+
+.op-btn:hover {
+  background-color: #166a80;
+}
+
+.op-btn:active {
+  transform: translateY(1px);
+}
+
+.clear-btn {
+  width: 100%;
+  margin-top: 10px;
+  padding: 10px;
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: #334155;
+  background-color: #e2e8f0;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.clear-btn:hover {
+  background-color: #cbd5e1;
+}
+
+.result-panel {
+  margin-top: 22px;
+  padding: 18px 16px;
+  border-radius: 10px;
+  background-color: #0f172a;
+  color: #f8fafc;
+  text-align: right;
+  border: 2px solid #0f172a;
+}
+
+.result-panel.is-error {
+  background-color: #7f1d1d;
+  border-color: #ef4444;
+}
+
+.result-panel.is-success {
+  background-color: #0f172a;
+  border-color: #14b8a6;
+}
+
+.result-label {
+  font-size: 0.74rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #94a3b8;
+  margin-bottom: 4px;
+}
+
+.result-panel.is-error .result-label {
+  color: #fecaca;
+}
+
+.expression-text {
+  font-family: "Consolas", "Courier New", monospace;
+  font-size: 0.92rem;
+  color: #cbd5e1;
+  min-height: 1.3em;
+}
+
+.result-value {
+  font-family: "Consolas", "Courier New", monospace;
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-top: 4px;
+  word-break: break-word;
+}
+
+.card-footer {
+  text-align: center;
+  font-size: 0.8rem;
+  color: #64748b;
+  margin-top: 18px;
+}

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Web Development Laboratory | RU-100-01-00002-V2 (Set B)</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f3f5f8;
+      color: #1e293b;
+      line-height: 1.6;
+      padding: 40px 16px;
+    }
+    .wrapper { max-width: 820px; margin: 0 auto; }
+    header {
+      background-color: #0b2038;
+      color: #ffffff;
+      padding: 28px 32px;
+      border-radius: 10px;
+      border-bottom: 4px solid #d99b26;
+      margin-bottom: 28px;
+    }
+    header p { color: #f3c45d; font-size: 0.88rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; }
+    header h1 { font-family: Georgia, "Times New Roman", serif; font-size: 1.9rem; margin: 6px 0 4px; }
+    header .sub { color: #cbd5e1; font-size: 0.95rem; text-transform: none; letter-spacing: 0; font-weight: 400; }
+    .list { display: grid; gap: 14px; }
+    a.card {
+      display: block;
+      text-decoration: none;
+      background-color: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-left: 5px solid #0b2038;
+      border-radius: 8px;
+      padding: 18px 22px;
+      color: inherit;
+      transition: transform 0.2s, border-color 0.2s, box-shadow 0.2s;
+    }
+    a.card:hover {
+      transform: translateX(4px);
+      border-left-color: #d99b26;
+      box-shadow: 0 8px 20px rgba(11, 32, 56, 0.08);
+    }
+    .unit { font-size: 0.78rem; font-weight: 700; text-transform: uppercase; color: #b47812; letter-spacing: 0.05em; }
+    .card h2 { font-size: 1.18rem; color: #0b2038; margin: 2px 0 4px; }
+    .card p { font-size: 0.92rem; color: #475569; }
+    footer { text-align: center; font-size: 0.85rem; color: #64748b; margin-top: 28px; }
+  </style>
+</head>
+<body>
+  <div class="wrapper">
+    <header>
+      <p>Rungta International Skills University, Bhilai</p>
+      <h1>Web Development Laboratory &ndash; Set B</h1>
+      <p class="sub">Course Code: RU-100-01-00002-V2 &bull; Five Unit-Wise Practicals (Max Marks: 10)</p>
+    </header>
+
+    <main class="list">
+      <a class="card" href="practical1.html">
+        <span class="unit">Practical 1 &bull; Unit 1: HTML Fundamentals</span>
+        <h2>Simple Travel Information Webpage</h2>
+        <p>Pure HTML5 document describing Jaipur &ndash; The Pink City with headings, paragraphs, unordered list, formatting tags, and comments.</p>
+      </a>
+
+      <a class="card" href="practical2.html">
+        <span class="unit">Practical 2 &bull; Unit 2: HTML5 Web Page Development</span>
+        <h2>Online Event Registration Page</h2>
+        <p>College event registration form with name, email, phone, DOB, radio buttons, terms checkbox, Submit/Reset buttons, and HTML5 validation.</p>
+      </a>
+
+      <a class="card" href="practical3/index.html">
+        <span class="unit">Practical 3 &bull; Unit 3: CSS</span>
+        <h2>Responsive College Course Page</h2>
+        <p>Three academic program sections styled with external CSS, CSS Grid, hover pseudo-classes, and responsive media queries.</p>
+      </a>
+
+      <a class="card" href="practical4/index.html">
+        <span class="unit">Practical 4 &bull; Unit 4: JavaScript Fundamentals</span>
+        <h2>Interactive Simple Calculator</h2>
+        <p>Two-number calculator with separate arithmetic functions, division-by-zero checks, addEventListener(), and DOM updates.</p>
+      </a>
+
+      <a class="card" href="practical5/index.html">
+        <span class="unit">Practical 5 &bull; Unit 5: Web Hosting and Deployment</span>
+        <h2>College Event Website (GitHub Pages Ready)</h2>
+        <p>TechNova 2026 event website with organized HTML, CSS, and image folders including date, venue, schedule, and contact details.</p>
+      </a>
+    </main>
+
+    <footer>
+      School of Computer Science and Engineering &bull; Web Development: HTML, CSS, and JavaScript
+    </footer>
+  </div>
+</body>
+</html>
