@@ -4,10 +4,14 @@
 School of Computer Science and Engineering  
 Course: Web Development: HTML, CSS, and JavaScript
 
+**Student Name:** Nitish Yadav  
+**ERP ID:** RU-26-01238  
+**Program / Branch:** CSE (Cybersecurity)
+
 ## Folder Structure
 
 ```text
-web-dev-lab-set-b/
+Nitish-Yadav_RU-26-01238_CSE-Cybersecurity/
 ├── index.html                  # Hub linking to all 5 practicals
 ├── practical1.html             # Unit 1: Simple Travel Information Webpage (HTML5)
 ├── practical2.html             # Unit 2: Online Event Registration Page (HTML5 Form)
@@ -37,10 +41,10 @@ web-dev-lab-set-b/
 
 ## How to Publish on GitHub & Enable GitHub Pages
 
-1. Create a new **public** repository on GitHub (for example, `web-dev-lab-set-b`).
+1. Create a new **public** repository on GitHub (for example, `Nitish-Yadav_RU-26-01238_CSE-Cybersecurity`).
 2. Push this local repository to GitHub:
    ```bash
-   git remote add origin https://github.com/<your-username>/web-dev-lab-set-b.git
+   git remote add origin https://github.com/Nitishyadav9124/Nitish-Yadav_RU-26-01238_CSE-Cybersecurity.git
    git branch -M main
    git push -u origin main
    ```
@@ -48,6 +52,6 @@ web-dev-lab-set-b/
 4. Under **Build and deployment → Source**, choose **Deploy from a branch**.
 5. Select branch `main` and folder `/ (root)`, then click **Save**.
 6. Wait ~1 minute and open the published URL:
-   - Hub page: `https://<your-username>.github.io/web-dev-lab-set-b/`
-   - Practical 5 site: `https://<your-username>.github.io/web-dev-lab-set-b/practical5/`
+   - Hub page: `https://nitishyadav9124.github.io/Nitish-Yadav_RU-26-01238_CSE-Cybersecurity/`
+   - Practical 5 site: `https://nitishyadav9124.github.io/Nitish-Yadav_RU-26-01238_CSE-Cybersecurity/practical5/`
 7. Share the respective public GitHub file links and the live GitHub Pages URL with your subject teacher.
