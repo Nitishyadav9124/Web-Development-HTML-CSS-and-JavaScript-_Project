@@ -4,14 +4,14 @@
 School of Computer Science and Engineering  
 Course: Web Development: HTML, CSS, and JavaScript
 
-**Student Name:** Mohammad Afridi  
-**ERP ID:** RU-26-02799  
+**Student Name:** Nitish Yadav  
+**ERP ID:** RU-26-01238  
 **Program / Branch:** CSE (Cybersecurity)
 
 ## Folder Structure
 
 ```text
-Mohammad-Afridi_RU-26-02799_CSE-Cybersecurity/
+Nitish-Yadav_RU-26-01238_CSE-Cybersecurity/
 ├── index.html                  # Hub linking to all 5 practicals
 ├── practical1.html             # Unit 1: Simple Travel Information Webpage (HTML5)
 ├── practical2.html             # Unit 2: Online Event Registration Page (HTML5 Form)
